@@ -4,6 +4,8 @@
 Start from one concise overarching framework, then revisit it at increasing levels of depth. Students should see both the forest and the trees. The framework is an organizer, not a license to treat distinct theories as identical.
 
 ## A course-level learning arc
+For a standalone lecture, begin with a restrained title page identifying the lecture and presenter. Start the learning arc on the first content slide: a genuine question, phenomenon, concept or learning objective can orient students before the detailed explanation. Place contextual anecdotes in that slide or speaker notes, not on the cover. For a continuing course sequence, retain established navigation and omit a redundant cover if appropriate.
+
 1. State the learning objective in observable terms (define, distinguish, explain, predict, interpret, evaluate).
 2. Introduce the concept and an explicit definition before application.
 3. Locate the concept inside a broader organizing map. Connect it to previously learned concepts and name where theories make distinct predictions.

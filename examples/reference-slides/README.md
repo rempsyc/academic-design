@@ -8,3 +8,5 @@ Selected source assets from Rémi's local presentation *A Brief Look at Moral Ps
 The showcase adapts ideas and uses the original controlled-vignette asset; its own HTML remains portable. Original course files are unchanged. These are personal reference assets; review rights before sharing publicly.
 
 Rendered originals: original-deontology-intro.png, original-heinz-stranger.png, original-judgment-map.png. These illustrate the original visual language; the showcase refines the layout and font hierarchy. The showcase-*.png files are verified v0.1 examples at 1280 x 720.
+
+`title-and-opening.png` compares the title page and first content slide from the v0.2.0 showcase side by side. [STYLE_OBSERVATIONS.md](STYLE_OBSERVATIONS.md) records recurring and contextual choices across additional presentations.

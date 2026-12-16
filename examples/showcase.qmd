@@ -13,6 +13,26 @@ format:
     embed-resources: true
 ---
 
+## Pédagogie intégrative imbriquée {#title-page .title-page lang="fr-CA"}
+
+::: {.title-meta}
+[Rémi Thériault]{.title-author} · Psychologie, UQAR
+
+Discussion avec Émilie Ringuet · Centre de pédagogie universitaire
+:::
+
+## Que restera-t-il de mon cours dans cinq ans ? {#opening .definition lang="fr-CA"}
+
+::: {.lead}
+Je reconnais certains concepts de mon baccalauréat. Quelques-uns ont changé ce que je remarque chez les autres.
+:::
+
+Des personnes étudiantes de PSY1703 me disent qu'il y a beaucoup de notions à apprendre. Lesquelles voudrait-on les voir utiliser spontanément après leurs études?
+
+::: {.notes}
+Exemple tiré de la discussion avec Émilie Ringuet. Partir de mon souvenir des stratégies d'acquiescement; les commentaires des personnes étudiantes et mon souvenir motivent une réflexion, sans mesurer la rétention de la cohorte.
+:::
+
 ## Social Cognition {.hero}
 
 How people understand themselves and others

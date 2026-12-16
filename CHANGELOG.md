@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.2.0 - Separate title page and content opening
+
+- Introduce the restrained `.title-page` layout and optional subtitle/metadata styles without changing existing content-slide classes.
+- Make the title page distinct from the first substantive slide in the agent instructions, teaching guidelines, Quarto template and showcase.
+- Illustrate the distinction with the discussion about integrative nested pedagogy and its opening question, including a side-by-side preview.
+- Record recurring and context-specific preferences from Rémi's prior presentations and define a process for deriving targeted updates from future examples.
+
 ## v0.1.1 — Documentation refinement
 
 - Preserve the original 16-section design brief verbatim as a historical reference.

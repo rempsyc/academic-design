@@ -12,12 +12,30 @@ format:
     embed-resources: true
 ---
 
-## Presentation title {#opening .hero}
+## Presentation title {#title-page .title-page}
 
-A concise description
+::: {.title-subtitle}
+A concise clarifying subtitle (optional)
+:::
+
+::: {.title-meta}
+[Rémi Thériault]{.title-author}
+
+Affiliation, event or date (optional)
+:::
 
 ::: {.notes}
-Opening remarks.
+Introduce yourself if needed. Remove optional subtitle or metadata blocks when not relevant; keep context and the hook for the next slide.
+:::
+
+## Opening question or concept {#opening .definition}
+
+::: {.lead}
+A concrete question, motivating example, or brief statement of the problem.
+:::
+
+::: {.notes}
+Introduce the intellectual problem. Replace this placeholder with an opening suited to the presentation; an anecdote or extra context can go here.
 :::
 
 ## Central concept {.definition}

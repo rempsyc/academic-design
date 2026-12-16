@@ -11,6 +11,21 @@ A presentation is an intellectual journey, not a document projected onto a wall.
 - A concise definition, diagram, image, or chart should do the intellectual work. Avoid duplicating a visual with a paragraph saying the same thing. Use parallel baselines for comparable items. Keep labels adjacent to their references.
 - Show each change with a distinct view where necessary. For controlled comparison keep irrelevant visual details fixed. A sequence needs consistent visual coordinates and clear order.
 
+## Title page and first content slide
+
+By default a standalone presentation begins with two distinct slides, each with a different purpose:
+
+| Title page | First content slide |
+| --- | --- |
+| Identifies the presentation and its presenter(s). | Initiates the intellectual journey. |
+| Title and author name are the default. | A concept, concrete phenomenon, genuine question, dilemma, illustration or key finding, depending on the audience and purpose. |
+| Add a concise clarifying subtitle, affiliation, event, date, or meeting context only if relevant. | Context paragraphs, anecdotes and prompts belong here or in the speaker notes. |
+| A calm visual hierarchy with generous space; optional restrained visual identity. | A purposeful composition appropriate to the content, not necessarily the same layout as the cover. |
+
+Use `.title-page` in Quarto for the cover and reserve `.hero`, `.definition`, `.activity`, or another content layout for the next slide. The title page normally contains no hook or context paragraph. A clarifying subtitle is optional and does not replace an opening slide. Preserve a meaningful existing cover when adapting a deck; omit a separate title page for a single-slide deliverable or a deliberately coverless sequence.
+
+See the first two slides of [the showcase](../examples/showcase.html) and the [side-by-side example](../examples/reference-slides/title-and-opening.png) drawn from the discussion with Émilie Ringuet. The same distinction is visible in the 2025 self-monitoring talk and the 2022 SELF talk; their particular colors, QR code, illustrations and event metadata are context-dependent choices, not universal requirements.
+
 ### Palette and typography defaults
 
 The implemented v0.1 theme (unchanged in v0.1.1) refines the original brief's colors to use darker accents for readability on the ivory background. These are the current Reveal.js defaults, not a requirement to override an existing project's theme.
@@ -66,3 +81,7 @@ Revise any slide that fails a relevant test. If actual visual inspection is unav
 - For a pedagogical dilemma, use personal experience or a concrete judgment first, then empirical evidence, then an explanation. Maintain controlled comparisons and meaningful audience participation.
 - Keep notes concise: finding, material qualification, transition, optional question. Inspect SVGs directly for text alignment, arrow directions, label size, geometry, gaps, legends and clipping.
 - When trade-offs arise, prioritize scientific accuracy, pedagogy, ease of delivery, concision, and then visual polish. Preserve useful prior designs rather than rebuilding them gratuitously.
+
+## Evolving the design system from examples
+
+When the presenter shares a presentation they like, compare its actual slides with previous reference examples. Record the source, the design choice, the evidence that it recurs (or is context-specific), and the intended use. Promote recurring or explicitly requested choices to defaults; retain one-off solutions as optional patterns. Propose narrowly scoped changes with their rationale, examples and possible trade-offs, rather than copying one deck's style wholesale. Keep a record in [reference observations](../examples/reference-slides/STYLE_OBSERVATIONS.md).
