@@ -1,0 +1,5 @@
+/.quarto/
+/.quarto-cache/
+**/*_files/
+**/.quarto/
+*.log

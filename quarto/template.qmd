@@ -1,0 +1,52 @@
+---
+pagetitle: "Presentation title"
+format:
+  revealjs:
+    theme: [default, theme.scss]
+    css: layouts.css
+    width: 1280
+    height: 720
+    margin: 0.07
+    center: true
+    slide-number: false
+    embed-resources: true
+---
+
+## Presentation title {#opening .hero}
+
+A concise description
+
+::: {.notes}
+Opening remarks.
+:::
+
+## Central concept {.definition}
+
+::: {.lead}
+A short, precise definition that names the construct.
+:::
+
+::: {.example}
+**Example.** Explain how it appears in practice.
+:::
+
+## Key distinction
+
+:::: {.compare-two}
+::: {.layout-item}
+[First concept]{.item-title}
+
+Definition or evidence.
+:::
+::: {.layout-item}
+[Second concept]{.item-title}
+
+Comparable definition or evidence.
+:::
+::::
+
+## Synthesis {.synthesis}
+
+::: {.lead}
+Connect the central concept to the larger framework.
+:::

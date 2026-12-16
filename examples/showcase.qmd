@@ -1,0 +1,251 @@
+---
+pagetitle: "Psychology: concepts, evidence, and explanation"
+author-meta: "Rémi Thériault"
+format:
+  revealjs:
+    theme: [default, ../quarto/theme.scss]
+    css: ../quarto/layouts.css
+    width: 1280
+    height: 720
+    margin: 0.065
+    center: true
+    slide-number: false
+    embed-resources: true
+---
+
+## Social Cognition {.hero}
+
+How people understand themselves and others
+
+::: {.notes}
+Concept-first hero: introduce the broad topic in one memorable phrase.
+:::
+
+## Social Categorization {.definition}
+
+::: {.lead}
+The mental process of classifying people into social groups based on perceived or inferred group membership.
+:::
+
+::: {.example}
+**Example.** Inferring someone's nationality from their accent, even when that inference is mistaken.
+:::
+
+## Stereotypes and Prejudice
+
+:::: {.compare-two}
+::: {.layout-item}
+[Stereotype]{.item-title}
+
+A belief about the characteristics of members of a social group.
+
+*“Members of this group are unusually competitive.”*
+:::
+::: {.layout-item}
+[Prejudice]{.item-title}
+
+An attitude toward people based on their group membership.
+
+*“I dislike members of this group.”*
+:::
+::::
+
+::: {.notes}
+Beliefs and evaluative attitudes are analytically distinct, though they often co-occur.
+:::
+
+## Three Approaches to Normative Ethics {.ethics-comparison}
+
+:::: {.compare-three}
+::: {.layout-item}
+[Deontology]{.item-title}
+
+Duties and principles
+
+What is the right action?
+
+*Kant*
+:::
+::: {.layout-item}
+[Consequentialism]{.item-title}
+
+Outcomes and well-being
+
+What produces the best outcome?
+
+*Mill*
+:::
+::: {.layout-item}
+[Virtue ethics]{.item-title}
+
+Character and flourishing
+
+What would a virtuous person do?
+
+*Aristotle*
+:::
+::::
+
+## A Moral Dilemma {.large-illustration}
+
+![](reference-slides/heinz-stranger.svg){fig-alt="Heinz faces a pharmacy containing medicine that a stranger urgently needs." width=95%}
+
+A stranger will die without medicine. Heinz cannot afford it; his only remaining option is to steal it.
+
+**Is stealing the medicine morally acceptable?**
+
+::: {.notes}
+Adapted from the Heinz dilemma. Ask for a judgment before offering a normative lens. Use the same framing with the mother illustration to vary relational proximity.
+:::
+
+## Relational Obligations {.activity}
+
+::: {.prompt}
+Would your judgment change if the person needing medicine were Heinz's mother?
+:::
+
+::: {.instruction}
+**Discuss in pairs (2 minutes)**
+
+Identify which feature of the situation changed and explain whether it should matter.
+:::
+
+::: {.notes}
+Debrief: distinguish equal moral worth from special obligations arising from relationships.
+:::
+
+## Moral Judgment Across Cultures {.empirical-figure}
+
+<div class="ad-bars" role="img" aria-label="Across 42 country samples, mean endorsement of sacrificing one to save five was 81 percent for Switch and 51 percent for Footbridge.">
+  <div class="ad-bar-row"><span>Switch</span><div class="ad-bar-track"><div class="ad-bar-fill" style="width:81%"></div></div><strong>81%</strong></div>
+  <div class="ad-bar-row"><span>Footbridge</span><div class="ad-bar-track"><div class="ad-bar-fill blue-fill" style="width:51%"></div></div><strong>51%</strong></div>
+  <div class="ad-bar-axis"><span>0%</span><span>50%</span><span>100%</span></div>
+</div>
+
+Average endorsement of sacrificing one person to save five
+
+::: {.source-note}
+Awad et al. (2020), PNAS · 42 country samples, online survey · Country-level averages
+:::
+
+::: {.notes}
+Values and interpretation from the original Mind Lab presentation's Awad et al. 2020 figure and notes. The published aggregate summary is descriptive; the paired vignettes differ in multiple ways. No interval has been added to these reported averages.
+:::
+
+## Interpreting Regression Coefficients {.empirical-figure}
+
+<svg class="ad-coef" viewBox="0 0 1000 335" role="img" aria-label="Hypothetical standardized regression coefficients with 95 percent confidence intervals: Empathy 0.40 (0.20, 0.60), perceived need 0.25 (0.05, 0.45), time pressure negative 0.15 (negative 0.35, 0.05).">
+<g font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#333333">
+<line x1="520" y1="15" x2="520" y2="251" stroke="#80663b" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="12" y="62">Empathy</text>
+<text x="12" y="138">Perceived need</text>
+<text x="12" y="214">Time pressure</text>
+<g stroke="#42695d" stroke-width="5" stroke-linecap="round" fill="#42695d"><line x1="610" y1="54" x2="790" y2="54"/><circle cx="700" cy="54" r="10"/><line x1="542.5" y1="130" x2="722.5" y2="130"/><circle cx="632.5" cy="130" r="10"/></g>
+<g stroke="#426783" stroke-width="5" stroke-linecap="round" fill="#426783"><line x1="362.5" y1="206" x2="542.5" y2="206"/><circle cx="452.5" cy="206" r="10"/></g>
+<text x="810" y="62" font-size="23">0.40</text><text x="742" y="138" font-size="23">0.25</text><text x="342" y="214" font-size="23" text-anchor="end">−0.15</text>
+<line x1="295" y1="251" x2="835" y2="251" stroke="#625f57" stroke-width="2"/>
+<g text-anchor="middle" font-size="22"><text x="295" y="282">−0.5</text><text x="520" y="282">0</text><text x="745" y="282">0.5</text><text x="565" y="322" font-size="24">Standardized regression coefficient (β)</text></g>
+</g>
+</svg>
+
+Points = estimates; lines = 95% confidence intervals
+
+::: {.source-note}
+Simulated example for teaching interpretation, not empirical results.
+:::
+
+::: {.notes}
+Hypothetical values: empathy .40 [.20,.60]; need .25 [.05,.45]; time pressure −.15 [−.35,.05]. Discuss the zero reference and precision; intervals are illustrative and do not represent fitted data.
+:::
+
+## The Bystander Decision Process
+
+:::: {.process}
+::: {.layout-item}
+[Notice]{.item-title}
+
+Become aware of the event.
+:::
+::: {.layout-item}
+[Interpret]{.item-title}
+
+Recognize a need for help.
+:::
+::: {.layout-item}
+[Decide]{.item-title}
+
+Assume responsibility and choose an action.
+:::
+::: {.layout-item}
+[Act]{.item-title}
+
+Provide help.
+:::
+::::
+
+::: {.source-note}
+Simplified teaching adaptation of Latané & Darley’s bystander intervention model.
+:::
+
+## Integrative Nested Pedagogy
+
+~~~{=html}
+<div class="nested-hierarchy">
+  <div class="nested-level"><strong>Overarching framework</strong>: People interpret social situations.
+    <div class="nested-level"><strong>Specific mechanism</strong>: Category-based inference.
+      <div class="nested-level"><strong>Concrete application</strong>: Inferring nationality from an accent.</div>
+    </div>
+  </div>
+</div>
+~~~
+
+Return to the overarching framework after examining each mechanism.
+
+## Evidence and Explanation {.transition}
+
+From a concept to a testable claim
+
+## Moral Judgment {.synthesis}
+
+~~~{=html}
+<div class="judgment-map">
+  <div class="map-root">Right or wrong?</div>
+  <div class="map-branches">
+    <div><h3>Consequences</h3><p>What happens?</p></div>
+    <div><h3>Relationships</h3><p>Who is affected?</p></div>
+    <div><h3>Means of action</h3><p>How is it done?</p></div>
+  </div>
+</div>
+~~~
+
+::: {.lead}
+Consequences are only part of the picture.
+:::
+
+::: {.notes}
+A reference slide from the Mind Lab presentation; map the consequences, relationships and means to earlier dilemmas.
+:::
+
+## A Conceptual Synthesis {.synthesis}
+
+::: {.lead}
+A theory links what we observe to an explanation of why it occurs.
+:::
+
+:::: {.compare-three}
+::: {.layout-item}
+[Concept]{.item-title}
+
+What are we describing?
+:::
+::: {.layout-item}
+[Mechanism]{.item-title}
+
+What could produce it?
+:::
+::: {.layout-item}
+[Evidence]{.item-title}
+
+What would distinguish explanations?
+:::
+::::

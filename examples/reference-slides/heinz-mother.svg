@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Heinz, pharmacy with medicine, and his mother</title>
+  <desc id="desc">A neutral diagram connects Heinz, a pharmacy storefront with a medicine bottle, and his mother.</desc>
+  <rect x="18" y="18" width="1164" height="304" rx="24" fill="#f3e8cd" stroke="#d8cdb9" stroke-width="3"/>
+  <g fill="none" stroke="#8b743d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M276 170h175"/>
+    <path d="m428 151 23 19-23 19"/>
+    <path d="M749 170h175"/>
+    <path d="m901 151 23 19-23 19"/>
+  </g>
+  <!-- Heinz -->
+  <g fill="#2b2b2b">
+    <circle cx="176" cy="111" r="38"/>
+    <path d="M101 244c4-48 34-76 75-76s71 28 75 76v10H101z"/>
+  </g>
+  <text x="176" y="292" text-anchor="middle" fill="#2b2b2b" font-family="Georgia, serif" font-size="31" font-weight="700">HEINZ</text>
+
+  <!-- Simple generic Pharmacy storefront + cross + medicine bottle -->
+  <g>
+    <!-- Storefront building -->
+    <rect x="478" y="88" width="166" height="156" rx="10" fill="#fffaf0" stroke="#8b743d" stroke-width="4.5"/>
+    <!-- Awning / sign header -->
+    <rect x="472" y="70" width="178" height="34" rx="7" fill="#e7d8b8" stroke="#8b743d" stroke-width="4.5"/>
+    <text x="561" y="94" text-anchor="middle" fill="#2b2b2b" font-family="Georgia, serif" font-size="18" font-weight="700" letter-spacing="1.2">PHARMACY</text>
+    <!-- Pharmacy cross inside storefront -->
+    <rect x="553" y="120" width="16" height="44" rx="2" fill="#547b70"/>
+    <rect x="539" y="134" width="44" height="16" rx="2" fill="#547b70"/>
+    <!-- Door & window -->
+    <rect x="512" y="182" width="42" height="62" rx="4" fill="#e7d8b8" stroke="#8b743d" stroke-width="3"/>
+    <rect x="570" y="182" width="52" height="36" rx="4" fill="#dfeae5" stroke="#8b743d" stroke-width="3"/>
+
+    <!-- Medicine bottle alongside storefront -->
+    <rect x="656" y="142" width="70" height="102" rx="12" fill="#fffaf0" stroke="#8b743d" stroke-width="4.5"/>
+    <path d="M671 142V124h40v18" fill="#d8c08a" stroke="#8b743d" stroke-width="4.5" stroke-linejoin="round"/>
+    <rect x="668" y="176" width="46" height="34" rx="5" fill="#e7d8b8"/>
+    <rect x="687" y="182" width="8" height="22" rx="1.5" fill="#8b743d"/>
+    <rect x="680" y="189" width="22" height="8" rx="1.5" fill="#8b743d"/>
+  </g>
+
+  <!-- Recipient -->
+  <g fill="#2b2b2b">
+    <circle cx="1024" cy="111" r="38"/>
+    <path d="M949 244c4-48 34-76 75-76s71 28 75 76v10H949z"/>
+  </g>
+  <text x="1024" y="292" text-anchor="middle" fill="#2b2b2b" font-family="Georgia, serif" font-size="28">Heinz’s mother</text>
+</svg>
