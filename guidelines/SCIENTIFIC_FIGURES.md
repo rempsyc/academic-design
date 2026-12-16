@@ -10,6 +10,13 @@
 ## Accuracy and reproducibility
 Keep original data, transformation and figure source (R/ggplot2, Python, or another documented reproducible workflow) with the relevant project. Record data provenance, filtering, model formula, scale, units, estimator, uncertainty calculation, and software version. Prefer SVG or high-resolution raster as suitable; embed or bundle locally and supply descriptive alt text. Check charts for scale, signs, denominators, rounding and label alignment. Use a concise citation (author/year and table or figure if applicable) adjacent to the chart; full details in bibliography or notes. Label approximate reconstructions and all simulated examples prominently.
 
+### Essential interpretation distinctions
+
+- Distinguish percentage points (absolute difference between two percentages) from relative percent change. For example, an increase from 20% to 30% is 10 percentage points, or a 50% relative increase.
+- Distinguish correlations or associations from causal effects; causal claims require an appropriate design, identification assumptions, and supporting evidence.
+- Distinguish a statistically nonsignificant finding from evidence of no meaningful effect. Report the estimate and uncertainty; absence of statistical significance alone does not establish equivalence or a null effect.
+- Keep qualifications that materially change interpretation visible alongside the figure. Speaker notes may carry additional methodological details, not replace essential on-slide context.
+
 ## Presentation versus publication
 Presentation: emphasize the main comparison, use fewer panels, large labels, visible intervals, and captions that can be read from the back row. Preserve necessary context even when detail is moved to an appendix. Publication: follow journal dimensions and accessibility requirements, retain sufficiently complete methods and detail, use vector export where required, and test at actual print size. Generate both from the same analysis rather than manually changing reported values.
 
